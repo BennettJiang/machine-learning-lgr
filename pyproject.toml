@@ -3,9 +3,9 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "ml-cart"
+name = "ml-lgr"
 version = "0.1.0"
-description = "Assignment 1: CART on Titanic data"
+description = "LASSO / Ridge Logistic Regression on Titanic data (Hold-out + CV)"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
